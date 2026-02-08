@@ -1,1 +1,1 @@
-hey,This is the first file in the vs for the learning of the Git and git Hub.
+hey,This are the first file in the vs for the learning of the Git and and and gitHub.
